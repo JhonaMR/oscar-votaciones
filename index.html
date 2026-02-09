@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Oscar Votes · Login</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" type="image/x-icon" href="assets/oscar.ico">
+  <link rel="shortcut icon" href="assets/oscar.ico">
+
+</head>
+<body>
+
+  <div class="login-container">
+
+    <h1>Oscar Votes 🎬</h1>
+
+    <div class="tabs">
+      <button id="tab-login" class="active">Ingreso</button>
+      <button id="tab-register">Registro</button>
+    </div>
+
+    <form id="login-form">
+      <input type="text" id="login-code" placeholder="3 letras" maxlength="3">
+      <input type="password" id="login-pin" placeholder="PIN 4 dígitos" maxlength="4">
+      <button type="submit">Ingresar</button>
+    </form>
+
+    <form id="register-form" class="hidden">
+        <input type="text" id="register-code" placeholder="3 letras" maxlength="3">
+        <input type="password" id="register-pin" placeholder="PIN 4 dígitos" maxlength="4">
+        <input type="text" id="register-name" placeholder="Tu nombre visible">
+        <button type="submit">Registrarme</button>
+    </form>
+
+
+    <p id="error-msg"></p>
+
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

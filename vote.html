@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Oscar Votes · Votación</title>
+  <link rel="stylesheet" href="./css/vote.css">
+</head>
+<body>
+
+  <div class="vote-wrapper">
+
+    <header class="vote-header">
+      <h1 id="category-title">Cargando categoría...</h1>
+
+      <div class="progress">
+        <div id="progress-bar"></div>
+      </div>
+
+      <p id="progress-text"></p>
+    </header>
+
+    <!-- CONTENEDOR CLAVE PARA LAS TARJETAS -->
+    <div id="nominees" class="nominees-grid"></div>
+
+    <footer class="vote-footer">
+      <button id="prev-btn">← Anterior</button>
+      <!-- 🔧 QUITAMOS disabled para que el JS controle el flujo -->
+      <button id="next-btn">Siguiente →</button>
+    </footer>
+
+  </div>
+
+  <script type="module" src="./js/vote.js"></script>
+</body>
+</html>
